@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Currency Converter</string>
+    <string name="titre">Currency Converter</string>
+    <string name="convertir">CONVERTIR</string>
+    <string name="desc_inverser">Inverser les devises</string>
+    <string name="toast_montant_vide">Veuillez saisir un montant</string>
+
+    <!-- Touches du clavier numérique -->
+    <string name="key_0">0</string>
+    <string name="key_1">1</string>
+    <string name="key_2">2</string>
+    <string name="key_3">3</string>
+    <string name="key_4">4</string>
+    <string name="key_5">5</string>
+    <string name="key_6">6</string>
+    <string name="key_7">7</string>
+    <string name="key_8">8</string>
+    <string name="key_9">9</string>
+    <string name="key_point">.</string>
+    <string name="key_clear">C</string>
+
+    <!-- Valeur initiale du montant -->
+    <string name="montant_initial">0</string>
+
+    <!-- Liste des devises des deux Spinner -->
+    <string-array name="devises">
+        <item>USD</item>
+        <item>EUR</item>
+        <item>TND</item>
+        <item>GBP</item>
+        <item>JPY</item>
+        <item>CAD</item>
+    </string-array>
+</resources>

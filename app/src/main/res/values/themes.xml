@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CurrencyConverter" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/turquoise_fond</item>
+        <item name="colorPrimaryDark">@color/turquoise_fond</item>
+        <item name="colorAccent">@color/turquoise_touches</item>
+        <item name="android:statusBarColor">@color/turquoise_fond</item>
+    </style>
+</resources>
